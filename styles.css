@@ -1,0 +1,151 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    position: relative;
+    background: url('3.6.png') no-repeat center/cover;
+}
+
+/* Fixed Navigation Bar */
+.navbar {
+position: fixed;
+top: 0;
+width: 100%;
+background-color: white;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 10px 30px;
+box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+z-index: 1000;
+}
+
+.navbar .logo {
+display: flex;
+align-items: center;
+}
+
+.navbar img {
+width: 40px;
+margin-right: 10px;
+}
+
+.navbar h1 {
+font-size: 20px;
+color: #444;
+}
+
+.nav-links {
+list-style: none;
+display: flex;
+gap: 25px;
+}
+
+.nav-links li a {
+text-decoration: none;
+color: #333;
+font-weight: bold;
+padding: 8px 12px;
+transition: all 0.3s ease;
+}
+
+.nav-links li a:hover {
+color: #fff;
+background-color: #ff8c00;
+border-radius: 5px;
+}
+
+/* Landing Container */
+.container {
+display: flex;
+justify-content: center;
+align-items: center;
+padding-top: 100px;
+height: 100vh;
+}
+
+.login-box {
+background-color: #f0f4f7;
+padding: 40px 30px;
+width: 350px;
+border-radius: 15px;
+box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+position: relative;
+}
+
+.login-box h2 {
+text-align: center;
+color: #00695c;
+margin-bottom: 25px;
+}
+
+.login-box input[type="text"],
+.login-box input[type="password"] {
+width: 100%;
+padding: 12px;
+margin: 10px 0;
+border: 1px solid #ccc;
+border-radius: 10px;
+outline: none;
+transition: 0.3s;
+}
+
+.login-box input[type="text"]:focus,
+.login-box input[type="password"]:focus {
+border-color: #00bfa5;
+box-shadow: 0 0 5px #00bfa5;
+}
+
+.login-box .options {
+display: flex;
+justify-content: space-between;
+align-items: center;
+font-size: 14px;
+}
+
+.login-box input[type="checkbox"] {
+margin-right: 5px;
+}
+
+.login-box button {
+width: 100%;
+padding: 12px;
+background-color: #ffc107;
+color: white;
+font-weight: bold;
+border: none;
+border-radius: 10px;
+margin-top: 15px;
+cursor: pointer;
+transition: background-color 0.3s ease;
+}
+
+.login-box button:hover {
+background-color: #ff9800;
+}
+
+/* Illustration next to login box */
+.illustration {
+margin-left: 50px;
+}
+
+.illustration img {
+max-width: 400px;
+}
+
+@media (max-width: 900px) {
+.container {
+flex-direction: column;
+padding-top: 150px;
+}
+
+.illustration {
+margin-left: 0;
+margin-top: 30px;
+}
+}
